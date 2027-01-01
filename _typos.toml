@@ -1,9 +1,11 @@
 
 [default.extend-words]
+hge = "hge"  # footnote id prefix (human germline editing)
 # words that should not be corrected
 
 
 [files]
 extend-exclude = [
+    "*.svg",
     ".gitignore",
 ]

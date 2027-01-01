@@ -2,13 +2,13 @@
 
 A curated[^curation_details] list of awesome resources on human germline editing[^definition_hge].
 
-![](./assets/hge.svg) [^image_attribution]
+![](./assets/hge.jpg) [^image_attribution]
 
 [^definition_hge]: (from Wikipedia, see citation at the bottom) **Human germline engineering**, or **heritable human genome editing**, is the modification of the genome of human [germ cells](https://en.wikipedia.org/wiki/Germ_cell 'Germ cell') (eggs, sperm) or early [embryos](https://en.wikipedia.org/wiki/Embryo 'Embryo') such that the changes are [heritable](https://en.wikipedia.org/wiki/Heredity 'Heredity') and passed to future generations. It is distinguished from [somatic gene therapy](https://en.wikipedia.org/wiki/Gene_therapy 'Gene therapy'), which affects only the treated individual. Modern approaches use [CRISPR](https://en.wikipedia.org/wiki/CRISPR_gene_editing 'CRISPR gene editing')-based tools, including base and prime editing. The field drew global attention in 2018 when He Jiankui announced the first gene-edited babies — widely condemned as premature and unethical. Heritable editing remains broadly prohibited for clinical use across jurisdictions, and international bodies have set frameworks for any future translation. CITATION: Wikipedia contributors. "Human germline engineering." Wikipedia. Accessed June 17, 2026. <https://en.wikipedia.org/wiki/Human_germline_engineering>.
 
 [^curation_details]: This list follows specific scoping guidelines. **Foundational Reports & Frameworks** collects the consensus reports that govern any future clinical use. **Methods** covers the editing technologies and key embryo-editing studies. **The He Jiankui Affair** documents the 2018 edited-baby case and its fallout. **Governance, Policy & Law** covers treaties, regulators, and the global policy landscape. **Organizations & Initiatives** lists the institutes and watchdogs shaping the field. **Books & Long-Form** covers accessible authoritative treatments. General CRISPR tooling is covered by awesome-genetic-engineering; broader ethics by awesome-bioethics; reproductive context by awesome-reprogenetics.
 
-[^image_attribution]: Image via Wikimedia Commons (CC BY 4.0), credit: DataBase Center for Life Science (DBCLS). Source: <https://commons.wikimedia.org/wiki/File:202410_CRISPR-Cas9.svg>.
+[^image_attribution]: Image: [Microscope with manipulators and injectors](https://commons.wikimedia.org/wiki/File:Microscope_with_manipulators_and_injectors-01_pl.jpg) by Pleple2000, via Wikimedia Commons, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Cropped to a banner from the original. Image Description: a micromanipulation and microinjection microscope rig.
 
 ## Contents
 
